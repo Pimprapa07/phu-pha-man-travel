@@ -1,0 +1,1072 @@
+
+/* กำหนดสีหลักของเว็บไซต์ */
+:root {
+    --green: #204D3B;
+    --light-green: #789879;
+    --cream: #F6F4EA;
+    --white: #FFFFFF;
+    --text: #263D32;
+}
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Noto Sans Thai', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Prompt', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* เมนูด้านบน */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px #00000008;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--green);
+    line-height: 1.3;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 7px;
+    color: var(--light-green);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--light-green);
+}
+
+/* ภาพหน้าปกเว็บไซต์ */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background-color: #365C48;
+    background-image:
+        linear-gradient(90deg, #102D23CC, #102D2320),
+        url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 680px;
+}
+
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #D8E8CC;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 550px;
+    margin-bottom: 30px;
+    color: #F0F3EA;
+}
+
+/* ช่องค้นหา */
+.search-box {
+    display: flex;
+    background: white;
+    padding: 7px;
+    border-radius: 12px;
+    max-width: 530px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 25px #00000020;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    background: transparent;
+}
+
+.search-box button {
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: var(--light-green);
+}
+
+.explore-btn {
+    display: inline-block;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+/* สถานที่ท่องเที่ยวแนะนำ */
+.featured {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading span,
+.about-content span {
+    color: var(--light-green);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.section-heading h2,
+.about-content h2 {
+    color: var(--green);
+    font-size: clamp(26px, 4vw, 36px);
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #748076;
+}
+
+/* การ์ดสถานที่ท่องเที่ยว */
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.place-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px #00000008;
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000015;
+}
+
+.place-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.place-info {
+    padding: 22px;
+}
+
+.place-info h3 {
+    color: var(--green);
+    margin: 8px 0;
+}
+
+.place-info p {
+    font-size: 14px;
+    color: #748076;
+}
+
+.category {
+    display: inline-block;
+    background: #E8EFE5;
+    color: var(--green);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.view-all {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 28px;
+    border: 1px solid var(--green);
+    border-radius: 8px;
+    color: var(--green);
+    transition: 0.3s;
+}
+
+.view-all:hover {
+    background: var(--green);
+    color: white;
+}
+
+/* เกี่ยวกับภูผาม่าน */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 8%;
+    background: #E7EDE2;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-content p {
+    margin: 20px 0;
+    color: #526559;
+}
+
+.about-content a {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+    background: #173D2E;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h3 {
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #C8D8CD;
+}
+
+/* รองรับแท็บเล็ต */
+@media (max-width: 900px) {
+    .place-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 30px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* รองรับโทรศัพท์มือถือ */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 50px 6%;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .search-box button {
+        padding: 10px 15px;
+    }
+
+    .place-grid,
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .featured,
+    .about {
+        padding: 50px 6%;
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+}
+/* แสดงสถานที่ท่องเที่ยว 4 แห่ง */
+.place-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 900px) {
+    .place-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.place-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.place-card img {
+    height: 220px;
+}
+
+.place-info h3 {
+    font-size: 19px;
+}
+
+.place-info .read-more {
+    color: #204D3B;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+    .place-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* หน้ารวมสถานที่ท่องเที่ยว */
+.page-banner {
+    background-image:
+        linear-gradient(#102D2399, #102D23AA),
+        url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.page-banner span {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #D8E8CC;
+}
+
+.page-banner h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 12px 0;
+}
+
+.places-section {
+    padding: 50px 7% 80px;
+    min-height: 60vh;
+}
+
+.filter-area {
+    max-width: 1250px;
+    margin: 0 auto 30px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 17px 22px;
+    border: 1px solid #D5DFD2;
+    border-radius: 12px;
+    background: white;
+    color: #204D3B;
+    outline-color: #789879;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.filter-btn {
+    border: 1px solid #D5DFD2;
+    background: white;
+    color: #204D3B;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #204D3B;
+    color: white;
+    border-color: #204D3B;
+}
+
+#resultCount {
+    max-width: 1250px;
+    margin: 0 auto 20px;
+    color: #526559;
+    font-size: 14px;
+}
+
+#noResults {
+    text-align: center;
+    padding: 70px 20px;
+    color: #748076;
+}
+
+@media (max-width: 600px) {
+    .page-banner {
+        padding: 55px 15px;
+    }
+
+    .places-section {
+        padding: 30px 6% 50px;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+}
+
+/* หน้ารายละเอียดสถานที่ */
+.detail-hero {
+    min-height: 480px;
+    background-color: #204D3B;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 8%;
+    color: white;
+}
+
+.detail-hero h1 {
+    font-size: clamp(32px, 5vw, 60px);
+    margin: 15px 0 5px;
+}
+
+.detail-hero p {
+    font-size: 16px;
+}
+
+.detail-container {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 80px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #204D3B;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+    gap: 30px;
+}
+
+.detail-description,
+.highlight-box {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.detail-label {
+    color: #789879;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.detail-layout h2 {
+    color: #204D3B;
+    margin: 12px 0 20px;
+}
+
+.detail-description p {
+    color: #526559;
+    line-height: 2;
+}
+
+.detail-description img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.highlight-box ul {
+    list-style: none;
+}
+
+.highlight-box li {
+    padding: 14px 0;
+    border-bottom: 1px solid #E7EDE2;
+    color: #526559;
+}
+
+.highlight-box li::before {
+    content: "✓";
+    color: #789879;
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+.location-text {
+    margin-top: 25px;
+    padding: 15px;
+    background: #E7EDE2;
+    border-radius: 10px;
+    color: #204D3B;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-hero {
+        min-height: 350px;
+        padding: 35px 6%;
+    }
+
+    .detail-description,
+    .highlight-box {
+        padding: 22px;
+    }
+}
+
+/* รูปภาพและคลิปรีวิว */
+.travel-media {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 5%;
+}
+
+.media-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.media-heading span,
+.review-info span {
+    color: #789879;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.media-heading h2 {
+    color: #204D3B;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.media-heading p {
+    color: #777;
+}
+
+/* แกลเลอรีแบบ Masonry */
+.travel-gallery {
+    column-count: var(--gallery-count, 3);
+    column-gap: 18px;
+}
+
+.travel-photo {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 18px;
+    border: none;
+    background: transparent;
+    break-inside: avoid;
+    cursor: zoom-in;
+}
+
+.travel-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.travel-photo:hover img {
+    filter: brightness(0.9);
+}
+
+/* หน้าต่างขยายภาพ */
+#travelLightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+#travelLightbox::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+#travelLargeImage {
+    display: block;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#travelClose {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #0009;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* คลิปรีวิว TikTok */
+.travel-review {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 40px;
+    margin-top: 50px;
+    background: #E7EDE2;
+    border-radius: 24px;
+}
+
+.travel-video {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 9 / 16;
+    background: #111;
+    border-radius: 18px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.travel-video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.review-info h2 {
+    color: #204D3B;
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.review-info p {
+    color: #526559;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.travel-tiktok {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 10px;
+    background: #204D3B;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.travel-tiktok:hover {
+    background: #789879;
+    color: white;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 768px) {
+    .travel-gallery {
+        column-count: 2;
+        column-gap: 12px;
+    }
+
+    .travel-photo {
+        margin-bottom: 12px;
+    }
+
+    .travel-review {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .review-info {
+        text-align: center;
+    }
+
+    .travel-video {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 400px) {
+    .travel-gallery {
+        column-count: 1;
+    }
+}
+/* จัดรูปภาพให้มีขนาดเท่ากัน */
+.travel-gallery {
+    display: grid;
+    grid-template-columns: repeat(var(--gallery-count, 3), minmax(0, 1fr));
+    gap: 18px;
+}
+
+.travel-photo {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.travel-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    .travel-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* รูปปกคลิป TikTok */
+.travel-video-cover {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.travel-video-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.travel-video-cover:hover img {
+    transform: scale(1.05);
+}
+
+.travel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    font-size: 28px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s;
+}
+
+.travel-video-cover:hover .travel-play {
+    background: #204D3B;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.travel-video-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 15px;
+    background: linear-gradient(transparent, #0009);
+    color: white;
+    font-size: 13px;
+}
+
+/* พิกัดและแผนที่สถานที่ท่องเที่ยว */
+.travel-map-section {
+    max-width: 1200px;
+    margin: 60px auto 80px;
+    padding: 0 5%;
+}
+
+.travel-map-card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(32, 77, 59, 0.08);
+}
+
+.travel-map-frame {
+    width: 100%;
+    height: 420px;
+}
+
+.travel-map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.travel-map-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.map-small-label {
+    color: #789879;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.travel-map-info h3 {
+    color: #204D3B;
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.travel-map-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+.travel-map-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.map-direction-btn,
+.map-open-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.map-direction-btn {
+    background: #204D3B;
+    color: white;
+    border: 1px solid #204D3B;
+}
+
+.map-open-btn {
+    background: white;
+    color: #204D3B;
+    border: 1px solid #204D3B;
+}
+
+.map-direction-btn:hover,
+.map-open-btn:hover {
+    background: #789879;
+    border-color: #789879;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* รองรับโทรศัพท์มือถือ */
+@media (max-width: 768px) {
+    .travel-map-frame {
+        height: 320px;
+    }
+
+    .travel-map-info {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .travel-map-buttons {
+        width: 100%;
+    }
+
+    .map-direction-btn,
+    .map-open-btn {
+        flex: 1;
+        text-align: center;
+    }
+}
+/* แก้ไขขนาดแผนที่ */
+.travel-map-frame {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.travel-map-frame iframe {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    margin: 0 !important;
+    border: 0 !important;
+}
+
+/* ปรับแผนที่สำหรับมือถือ */
+@media (max-width: 768px) {
+
+    .travel-map-frame {
+        height: 300px;
+    }
+
+    .travel-map-info {
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .travel-map-buttons {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .map-direction-btn,
+    .map-open-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 8px;
+        font-size: 12px;
+        text-align: center;
+        min-height: 45px;
+    }
+}

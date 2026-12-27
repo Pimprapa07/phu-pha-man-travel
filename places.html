@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สถานที่ท่องเที่ยว | PHU PHA MAN TRAVEL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            PHU PHA MAN
+            <span>TRAVEL</span>
+        </a>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="places.html" class="active">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับภูผาม่าน</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <span>EXPLORE DESTINATIONS</span>
+        <h1>สถานที่ท่องเที่ยว</h1>
+        <p>ออกเดินทางไปค้นพบเสน่ห์ของภูผาม่าน</p>
+    </section>
+
+    <main class="places-section">
+
+        <div class="filter-area">
+
+            <input type="search" id="searchInput"
+                placeholder="ค้นหาชื่อสถานที่ท่องเที่ยว..."
+                aria-label="ค้นหาสถานที่ท่องเที่ยว">
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="ทั้งหมด">
+                    ทั้งหมด
+                </button>
+
+                <button class="filter-btn" data-category="ธรรมชาติ">
+                    ธรรมชาติ
+                </button>
+
+                <button class="filter-btn" data-category="วัดและศาสนสถาน">
+                    วัดและศาสนสถาน
+                </button>
+
+                <button class="filter-btn" data-category="ฟาร์มท่องเที่ยว">
+                    ฟาร์มท่องเที่ยว
+                </button>
+            </div>
+
+        </div>
+
+        <p id="resultCount" aria-live="polite"></p>
+
+        <div class="place-grid" id="allPlaces"></div>
+
+        <div id="noResults" hidden>
+            <h3>ไม่พบสถานที่ท่องเที่ยว</h3>
+            <p>ลองค้นหาด้วยคำอื่นอีกครั้ง</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <h3>PHU PHA MAN TRAVEL</h3>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวในอำเภอภูผาม่าน จังหวัดขอนแก่น</p>
+        <p>โครงการสาขาวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคชุมแพ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

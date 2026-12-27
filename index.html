@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHU PHA MAN TRAVEL | เที่ยวภูผาม่าน</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            PHU PHA MAN
+            <span>TRAVEL</span>
+        </a>
+
+        <nav>
+            <a href="index.html" class="active">หน้าแรก</a>
+            <a href="places.html">สถานที่ท่องเที่ยว</a>
+            <a href="#about">เกี่ยวกับภูผาม่าน</a>
+        </nav>
+    </header>
+
+    <!-- ภาพหน้าปกเว็บไซต์ -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="subtitle">EXPLORE PHU PHA MAN</span>
+
+            <h1>หลงรักธรรมชาติ<br>ที่ภูผาม่าน</h1>
+
+            <p>สัมผัสเสน่ห์แห่งขุนเขา สายหมอก และธรรมชาติ
+                ในอำเภอภูผาม่าน จังหวัดขอนแก่น</p>
+
+            <form class="search-box" action="places.html" method="get">
+                <input type="search" name="q"
+                    placeholder="ค้นหาสถานที่ท่องเที่ยว...">
+                <button type="submit">ค้นหา</button>
+            </form>
+
+            <a href="places.html" class="explore-btn">
+                สำรวจสถานที่ท่องเที่ยว →
+            </a>
+        </div>
+    </section>
+
+    <!-- สถานที่ท่องเที่ยวแนะนำ -->
+    <section class="featured">
+        <div class="section-heading">
+            <span>RECOMMENDED DESTINATIONS</span>
+            <h2>สถานที่ท่องเที่ยวแนะนำ</h2>
+            <p>ค้นพบความสวยงามของธรรมชาติในภูผาม่าน</p>
+        </div>
+
+        <div class="place-grid" id="featuredPlaces"></div>
+
+        <a href="places.html" class="view-all">
+            ดูสถานที่ท่องเที่ยวทั้งหมด →
+        </a>
+    </section>
+
+    <!-- ข้อมูลเกี่ยวกับภูผาม่าน -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="images/hero.jpg" alt="ธรรมชาติภูผาม่าน">
+        </div>
+
+        <div class="about-content">
+            <span>ABOUT PHU PHA MAN</span>
+            <h2>รู้จักภูผาม่าน</h2>
+
+            <p>อำเภอภูผาม่าน จังหวัดขอนแก่น เป็นพื้นที่ที่มี
+                ความสวยงามทางธรรมชาติ โอบล้อมด้วยภูเขา
+                และมีสถานที่ท่องเที่ยวที่น่าสนใจมากมาย
+                เหมาะสำหรับการพักผ่อนและสัมผัสวิถีชีวิตท้องถิ่น</p>
+
+            <a href="places.html">ออกไปค้นพบภูผาม่าน →</a>
+        </div>
+    </section>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer>
+        <h3>PHU PHA MAN TRAVEL</h3>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวในอำเภอภูผาม่าน จังหวัดขอนแก่น</p>
+        <p>โครงการสาขาวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคชุมแพ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
